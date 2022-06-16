@@ -1,0 +1,11 @@
+# Title of My Document
+## Sub-Title
+Here is my documentation
+
+|Information|Description|
+---|---|
+Concept|Use it to provide conceptual information, answering the question "what is this?"|
+Task|Use it to provide instructional information, answering the question "How to do this"|
+Reference|Use it to provide additional information, such as a table with reference values or additional information|
+
+
